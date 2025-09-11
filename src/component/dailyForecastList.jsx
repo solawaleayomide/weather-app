@@ -13,7 +13,7 @@ function DailyForecastList() {
 
   const forecast = dayLabels.map((day, i) => ({
     day,
-    icon: DetermineIcon(high?.[i]),
+    icon: DetermineIcon(low?.[i]),
     high: `${high?.[i]?.toFixed(0) ?? "--"}`,
     low: `${low?.[i]?.toFixed(0) ?? "--"}`,
   }));

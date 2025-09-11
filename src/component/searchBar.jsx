@@ -43,7 +43,11 @@ function SearchBar() {
           type="submit"
           className="bg-blue-500 rounded-lg text-neutral-100 px-3 py-2 text-sm font-medium hover:bg-blue-700 transition"
         >
-          Search
+          {loading ? (
+            <span className="inline-block w-4 h-4 border-2 border-t-transparent border-white rounded-full animate-spin"></span>
+          ) : (
+            "Search"
+          )}
         </button>
       </form>
       {error === "Location not found" && (
